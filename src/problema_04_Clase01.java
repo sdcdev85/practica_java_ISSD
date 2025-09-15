@@ -10,9 +10,6 @@ public class problema_04_Clase01 {
 
         int Sueldo_diario = cantidad_horas*pago_por_horas;
         System.out.println("El sueldo mensual del operario es: "+Sueldo_diario * 28);
-
-
-
     }
 }
 
